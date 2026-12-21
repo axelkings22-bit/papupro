@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "theking_client",
+  "version": "${version}",
+  "name": "TheKing Client",
+  "description": "Cliente ligero con modulos de HUD, rendimiento, visuales y cosmeticos locales.",
+  "authors": ["TheKing"],
+  "license": "MIT",
+  "icon": "assets/theking_client/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.theking.client.TheKingClient"]
+  },
+  "mixins": ["theking_client.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
